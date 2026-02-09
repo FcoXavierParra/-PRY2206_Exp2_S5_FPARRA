@@ -1,0 +1,45 @@
+Procedimiento PL/SQL terminado correctamente.
+INICIO | anio=2025 | tipos=102,103
+TRUNCATE OK (DETALLE/RESUMEN)
+TOTAL A PROCESAR=7
+Iter 1 | RUN=22176845-2 | TIPO=Avance en Efectivo | MONTO=99750 | RED=99750 | %=1 | APORTE=998
+Iter 2 | RUN=22424125-9 | TIPO=Avance en Efectivo | MONTO=420000 | RED=420000 | %=4 | APORTE=16800
+Iter 3 | RUN=22558061-8 | TIPO=Súper Avance en Efectivo | MONTO=206850 | RED=206850 | %=3 | APORTE=6206
+Iter 4 | RUN=6604004-6 | TIPO=Súper Avance en Efectivo | MONTO=1000000 | RED=1000000 | %=7 | APORTE=70000
+Iter 5 | RUN=6889505-7 | TIPO=Súper Avance en Efectivo | MONTO=800000 | RED=800000 | %=7 | APORTE=56000
+Iter 6 | RUN=13635212-3 | TIPO=Súper Avance en Efectivo | MONTO=800000 | RED=800000 | %=7 | APORTE=56000
+Iter 7 | RUN=21815821-k | TIPO=Avance en Efectivo | MONTO=315000 | RED=315000 | %=3 | APORTE=9450
+RESUMEN | 012025 | tipo=Avance en Efectivo | monto=99750 | aporte=998
+RESUMEN | 022025 | tipo=Avance en Efectivo | monto=420000 | aporte=16800
+RESUMEN | 022025 | tipo=Súper Avance en Efectivo | monto=206850 | aporte=6206
+RESUMEN | 092025 | tipo=Súper Avance en Efectivo | monto=1000000 | aporte=70000
+RESUMEN | 102025 | tipo=Súper Avance en Efectivo | monto=1600000 | aporte=112000
+RESUMEN | 122025 | tipo=Avance en Efectivo | monto=315000 | aporte=9450
+FIN | total=7 | procesadas=7
+COMMIT OK
+
+Procedimiento PL/SQL terminado correctamente.
+
+    NUMRUN D NRO_TARJETA NRO_TRANSACCION FECHA_TR TIPO_TRANSACCION                         MONTO_TRANSACCION APORTE_SBIF
+---------- - ----------- --------------- -------- ---------------------------------------- ----------------- -----------
+  22176845 2  3.1522E+10            1002 13/01/25 Avance en Efectivo                                   99750         998
+  22424125 9  3.1622E+10            1001 07/02/25 Avance en Efectivo                                  420000       16800
+  22558061 8  3.2023E+10            1002 14/02/25 Súper Avance en Efectivo                            206850        6206
+   6604004 6  2056604004            1001 16/09/25 Súper Avance en Efectivo                           1000000       70000
+   6889505 7  2096889505            1003 27/10/25 Súper Avance en Efectivo                            800000       56000
+  13635212 3  2.5414E+10            1003 27/10/25 Súper Avance en Efectivo                            800000       56000
+  21815821 k  3.1322E+10            1001 19/12/25 Avance en Efectivo                                  315000        9450
+
+7 filas seleccionadas. 
+
+
+MES_AN TIPO_TRANSACCION                         MONTO_TOTAL_TRANSACCIONES APORTE_TOTAL_ABIF
+------ ---------------------------------------- ------------------------- -----------------
+012025 Avance en Efectivo                                           99750               998
+022025 Avance en Efectivo                                          420000             16800
+022025 Súper Avance en Efectivo                                    206850              6206
+092025 Súper Avance en Efectivo                                   1000000             70000
+102025 Súper Avance en Efectivo                                   1600000            112000
+122025 Avance en Efectivo                                          315000              9450
+
+6 filas seleccionadas. 
